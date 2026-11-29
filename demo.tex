@@ -328,7 +328,7 @@
       \footnotesize Substitui marcadores correlacionados por poucas
       combinações não correlacionadas, sem usar o desfecho.
     \end{block}
-    \begin{block}{Floresta aleatória \cite{breiman2001random}}
+    \begin{block}{Random Forest (floresta aleatória) \cite{breiman2001random}}
       \footnotesize Conjunto de árvores; captura relações não lineares e interações.
     \end{block}
   \end{columns}
@@ -534,7 +534,7 @@
     \midrule
     \textbf{II}\newline marcadores do ECG &
       \textbf{Dados tabulares extraídos do sinal}: marcadores calculados em segmentos das derivações e resumidos por paciente (44 variáveis no protocolo A). Referência: Holter tabulado (10 medidas). &
-      Logística L1 e L2, PCA e floresta aleatória \\
+      Logística L1 e L2, PCA e Random Forest \\
     \midrule
     \textbf{III}\newline variáveis clínicas e exames &
       \textbf{Tabela do estudo}: 6 variáveis clínicas e exames (ecocardiograma e radiografia, ECG de repouso e Pro-BNP), sozinhos e somados ao ECG: aos marcadores do Cenário II ou ao sinal bruto. &
@@ -906,7 +906,7 @@
     \small
     \item Cada marcador é calculado em cada segmento e \textbf{resumido por
       paciente} (média e desvio-padrão, ou mediana e percentis).
-    \item Modelos: logística L1 e L2, PCA (4) + logística, floresta aleatória.
+    \item Modelos: logística L1 e L2, PCA (4) + logística, Random Forest.
   \end{itemize}
 \end{frame}
 
@@ -1089,13 +1089,13 @@
       \midrule
       ResNet-18, conjunto & ECG + clínicos & 2 min & 0,516 & 0,141 & 0,418 & 0,548 & 0,099 & 0,888 & 0,160 & 0,534 \\
       ResNet-18, taxa reduzida & ECG + clínicos & 2 min & \cellcolor{melhor}\textbf{0,579} & 0,180 & 0,455 & 0,673 & \cellcolor{melhor}\textbf{0,142} & 0,912 & 0,216 & 0,650 \\
-      ResNet-18, congelada & ECG + clínicos & 2 min & 0,577 & 0,146 & \cellcolor{melhor}\textbf{0,727} & 0,424 & 0,131 & \cellcolor{melhor}\textbf{0,929} & \cellcolor{melhor}\textbf{0,222} & 0,456 \\
+      ResNet-18, congelada & ECG + clínicos & 2 min & \cellcolor{melhor}0,577 & 0,146 & \cellcolor{melhor}\textbf{0,727} & 0,424 & 0,131 & \cellcolor{melhor}\textbf{0,929} & \cellcolor{melhor}\textbf{0,222} & 0,456 \\
       ResNet-18, conjunto & ECG + clínicos & 10 s & 0,491 & 0,113 & 0,400 & 0,569 & 0,100 & 0,889 & 0,159 & 0,551 \\
     \bottomrule
   \end{tabular}}
   \par\vspace{1pt}
   {\scriptsize\color{cinza}
-  \colorbox{melhor}{melhor valor da coluna}\ \ \colorbox{pior}{pior valor da coluna}
+  \colorbox{melhor}{melhor valor da coluna (na AUC, também o segundo)}\ \ \colorbox{pior}{pior valor da coluna}
   \qquad Valor de um classificador ao acaso: AUPRC e VPP = 0,106; VPN = 0,894}
 \end{frame}
 
@@ -1134,20 +1134,17 @@
     Marcadores, logística L1 & 44 & 0,585 [0,503--0,666] & 0,588 $\pm$ 0,044 & 0,163 & 0,400 & 0,706 \\
     Marcadores, PCA (2) + logística & 44 & 0,610 [0,524--0,692] & 0,618 $\pm$ 0,064 & 0,192 & 0,364 & 0,825 \\
     Marcadores, PCA (3) + logística & 44 & 0,602 [0,514--0,685] & 0,609 $\pm$ 0,058 & 0,193 & 0,364 & 0,825 \\
-    \textbf{Marcadores, PCA (4) + logística} & 44 & \textbf{0,624} [0,535--0,708] & 0,623 $\pm$ 0,052 & 0,232 & 0,345 & 0,868 \\
-    Marcadores, floresta aleatória & 44 & 0,621 [0,537--0,701] & 0,627 $\pm$ 0,025 & 0,184 & 0,400 & 0,801 \\
+    \textbf{Marcadores, PCA (4) + logística} & 44 & \cellcolor{melhor}\textbf{0,624} [0,535--0,708] & 0,623 $\pm$ 0,052 & 0,232 & 0,345 & 0,868 \\
+    Marcadores, Random Forest & 44 & \cellcolor{melhor}0,621 [0,537--0,701] & 0,627 $\pm$ 0,025 & 0,184 & 0,400 & 0,801 \\
     \bottomrule
   \end{tabular}
   \vspace{0.2cm}
   \begin{itemize}
     \footnotesize
-    \item Os melhores modelos reduzem a dimensão (PCA, floresta); o número de
-      componentes, 2, 3 ou 4, pouco muda o resultado.
-    \item Três marcadores resistiram à correção de Benjamini-Hochberg: média e
-      desvio-padrão da potência HF e \textbf{desvio-padrão da frequência
-      cardíaca}.
+    \item As 44 variáveis: 22 são a \textbf{média ou a mediana} de cada marcador
+      e 22 são o \textbf{desvio-padrão entre os segmentos}.
   \end{itemize}
-  \fonte{Sensibilidade e especificidade no limiar de cada modelo. AUPRC do acaso: 0,106.}
+  \fonte{\textbf{L2}: regressão logística que encolhe o peso de todas as variáveis. \textbf{L1}: encolhe e zera as variáveis pouco úteis. \textbf{Random Forest}: conjunto de árvores de decisão. Sensibilidade e especificidade no limiar de cada modelo; AUPRC do acaso: 0,106. Azul: melhor e segundo melhor AUC.}
 \end{frame}
 
 % fluxo 44 -> 2
@@ -1238,19 +1235,19 @@
     1 & Logística L2 & 32 & 0,552 [0,461--0,641] & 0,556 $\pm$ 0,103 & 0,168 & 0,345 & 0,719 \\
     1 & Logística L1 & 32 & 0,550 [0,457--0,637] & 0,555 $\pm$ 0,094 & 0,172 & 0,364 & 0,740 \\
     1 & PCA (4) + logística & 32 & 0,563 [0,477--0,646] & 0,568 $\pm$ 0,079 & 0,190 & 0,327 & 0,818 \\
-    1 & Floresta aleatória & 32 & 0,532 [0,439--0,621] & 0,541 $\pm$ 0,093 & 0,196 & 0,291 & 0,808 \\
+    1 & Random Forest & 32 & 0,532 [0,439--0,621] & 0,541 $\pm$ 0,093 & 0,196 & 0,291 & 0,808 \\
     \midrule
     \multicolumn{8}{l}{\textit{Conjunto 2: 1 + intervalo interquartil + fração de segmentos com evento}} \\
     2 & Logística L2 & 64 & 0,540 [0,447--0,626] & 0,542 $\pm$ 0,118 & 0,196 & 0,436 & 0,652 \\
     2 & Logística L1 & 64 & 0,548 [0,456--0,638] & 0,555 $\pm$ 0,081 & 0,185 & 0,364 & 0,715 \\
     \textbf{2} & \textbf{PCA (4) + logística} & 64 & \textbf{0,619} [0,537--0,700] & 0,623 $\pm$ 0,045 & 0,226 & 0,527 & 0,636 \\
-    2 & Floresta aleatória & 64 & 0,562 [0,469--0,652] & 0,569 $\pm$ 0,074 & 0,207 & 0,255 & 0,864 \\
+    2 & Random Forest & 64 & 0,562 [0,469--0,652] & 0,569 $\pm$ 0,074 & 0,207 & 0,255 & 0,864 \\
     \midrule
     \multicolumn{8}{l}{\textit{Conjunto 3: todos os resumos (inclui percentis 10 e 90)}} \\
     3 & Logística L2 & 122 & 0,545 [0,452--0,633] & 0,543 $\pm$ 0,131 & 0,186 & 0,382 & 0,695 \\
     3 & Logística L1 & 122 & 0,550 [0,461--0,638] & 0,558 $\pm$ 0,085 & 0,195 & 0,400 & 0,684 \\
     3 & PCA (4) + logística & 122 & 0,548 [0,461--0,635] & 0,559 $\pm$ 0,123 & 0,193 & 0,436 & 0,688 \\
-    3 & Floresta aleatória & 122 & 0,582 [0,495--0,671] & 0,593 $\pm$ 0,090 & 0,233 & 0,200 & 0,907 \\
+    3 & Random Forest & 122 & 0,582 [0,495--0,671] & 0,593 $\pm$ 0,090 & 0,233 & 0,200 & 0,907 \\
     \bottomrule
   \end{tabular}}
   \vspace{0.05cm}
@@ -1373,7 +1370,7 @@
     44 marcadores & Logística L1 & 0,605 $\pm$ 0,088 & 0,587 [0,516--0,657] \\
     44 marcadores & Logística L2 & 0,611 $\pm$ 0,094 & 0,602 [0,534--0,665] \\
     44 marcadores & PCA (4) + logística & 0,580 $\pm$ 0,099 & 0,571 [0,498--0,644] \\
-    44 marcadores & Floresta aleatória & 0,566 $\pm$ 0,113 & 0,559 [0,488--0,633] \\
+    44 marcadores & Random Forest & 0,566 $\pm$ 0,113 & 0,559 [0,488--0,633] \\
     \textbf{4 marcadores pré-especificados} & Logística L2 & \textbf{0,659} $\pm$ 0,078 & 0,657 [0,595--0,719] \\
     \midrule
     Seis variáveis clínicas & Logística L2 & 0,659 $\pm$ 0,082 & 0,657 [0,592--0,724] \\
