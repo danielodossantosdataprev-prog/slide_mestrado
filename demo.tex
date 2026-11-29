@@ -459,53 +459,59 @@
 \begin{frame}{Os dados que serão usados}
   \centering
   \begin{tikzpicture}[x=1cm,y=1cm]
+    \fill[black!8, rounded corners=2pt] (-0.22,0.12) rectangle (4.35,-0.76);
+    \fill[black!8, rounded corners=2pt] (-0.22,-0.86) rectangle (4.35,-4.14);
+    \fill[black!8, rounded corners=2pt] (4.48,0.12) rectangle (9.05,-2.86);
+    \fill[black!8, rounded corners=2pt] (4.48,-2.96) rectangle (9.05,-3.54);
+    \fill[black!8, rounded corners=2pt] (9.28,0.12) rectangle (13.85,-1.96);
+    \fill[black!8, rounded corners=2pt] (9.28,-2.06) rectangle (13.85,-4.44);
     \folder{0.00}{0.00}{Sinal do Holter 24 h}
-    \draw[azulesc, line width=0.5pt] (0.14,-0.20) -- (0.14,-0.66);
-    \draw[azulesc, line width=0.5pt] (0.14,-0.35) -- (0.38,-0.35) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Derivações X, Y e Z};
-    \draw[azulesc, line width=0.5pt] (0.14,-0.66) -- (0.38,-0.66) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {200 Hz, 24 horas};
-    \folder{0.00}{-1.13}{Holter tabulado (10)}
-    \draw[azulesc, line width=0.5pt] (0.14,-1.33) -- (0.14,-4.27);
-    \draw[azulesc, line width=0.5pt] (0.14,-1.48) -- (0.38,-1.48) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {RR mínimo};
-    \draw[azulesc, line width=0.5pt] (0.14,-1.79) -- (0.38,-1.79) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {RR máximo};
-    \draw[azulesc, line width=0.5pt] (0.14,-2.10) -- (0.38,-2.10) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Amplitude do RR};
-    \draw[azulesc, line width=0.5pt] (0.14,-2.41) -- (0.38,-2.41) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Extrassístoles ventriculares};
-    \draw[azulesc, line width=0.5pt] (0.14,-2.72) -- (0.38,-2.72) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Dupletes};
-    \draw[azulesc, line width=0.5pt] (0.14,-3.03) -- (0.38,-3.03) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Extrassístoles supraventriculares};
-    \draw[azulesc, line width=0.5pt] (0.14,-3.34) -- (0.38,-3.34) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {SDNN};
-    \draw[azulesc, line width=0.5pt] (0.14,-3.65) -- (0.38,-3.65) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {SDANN};
-    \draw[azulesc, line width=0.5pt] (0.14,-3.96) -- (0.38,-3.96) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {RMSSD};
-    \draw[azulesc, line width=0.5pt] (0.14,-4.27) -- (0.38,-4.27) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {pNN50};
+    \draw[azulesc, line width=0.5pt] (0.14,-0.20) -- (0.14,-0.64);
+    \draw[azulesc, line width=0.5pt] (0.14,-0.34) -- (0.38,-0.34) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Derivações X, Y e Z};
+    \draw[azulesc, line width=0.5pt] (0.14,-0.64) -- (0.38,-0.64) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {200 Hz, 24 horas};
+    \folder{0.00}{-0.98}{Holter tabulado (10)}
+    \draw[azulesc, line width=0.5pt] (0.14,-1.18) -- (0.14,-4.02);
+    \draw[azulesc, line width=0.5pt] (0.14,-1.32) -- (0.38,-1.32) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {RR mínimo};
+    \draw[azulesc, line width=0.5pt] (0.14,-1.62) -- (0.38,-1.62) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {RR máximo};
+    \draw[azulesc, line width=0.5pt] (0.14,-1.92) -- (0.38,-1.92) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Amplitude do RR};
+    \draw[azulesc, line width=0.5pt] (0.14,-2.22) -- (0.38,-2.22) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Extrassístoles ventriculares};
+    \draw[azulesc, line width=0.5pt] (0.14,-2.52) -- (0.38,-2.52) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Dupletes};
+    \draw[azulesc, line width=0.5pt] (0.14,-2.82) -- (0.38,-2.82) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Extrassístoles supraventriculares};
+    \draw[azulesc, line width=0.5pt] (0.14,-3.12) -- (0.38,-3.12) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {SDNN};
+    \draw[azulesc, line width=0.5pt] (0.14,-3.42) -- (0.38,-3.42) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {SDANN};
+    \draw[azulesc, line width=0.5pt] (0.14,-3.72) -- (0.38,-3.72) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {RMSSD};
+    \draw[azulesc, line width=0.5pt] (0.14,-4.02) -- (0.38,-4.02) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {pNN50};
     \folder{4.70}{0.00}{Ecocardiograma e radiografia (9)}
-    \draw[azulesc, line width=0.5pt] (4.84,-0.20) -- (4.84,-2.83);
-    \draw[azulesc, line width=0.5pt] (4.84,-0.35) -- (5.08,-0.35) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {FEVE};
-    \draw[azulesc, line width=0.5pt] (4.84,-0.66) -- (5.08,-0.66) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Átrio esquerdo};
-    \draw[azulesc, line width=0.5pt] (4.84,-0.97) -- (5.08,-0.97) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Diâmetro diastólico do VE};
-    \draw[azulesc, line width=0.5pt] (4.84,-1.28) -- (5.08,-1.28) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Diâmetro sistólico do VE};
-    \draw[azulesc, line width=0.5pt] (4.84,-1.59) -- (5.08,-1.59) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Espessura do septo};
-    \draw[azulesc, line width=0.5pt] (4.84,-1.90) -- (5.08,-1.90) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Espessura da parede posterior};
-    \draw[azulesc, line width=0.5pt] (4.84,-2.21) -- (5.08,-2.21) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Diâmetro diastólico do VD};
-    \draw[azulesc, line width=0.5pt] (4.84,-2.52) -- (5.08,-2.52) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Contratilidade do VD};
-    \draw[azulesc, line width=0.5pt] (4.84,-2.83) -- (5.08,-2.83) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Índice cardiotorácico};
-    \folder{4.70}{-3.30}{Laboratório (1)}
-    \draw[azulesc, line width=0.5pt] (4.84,-3.50) -- (4.84,-3.65);
-    \draw[azulesc, line width=0.5pt] (4.84,-3.65) -- (5.08,-3.65) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Pro-BNP};
+    \draw[azulesc, line width=0.5pt] (4.84,-0.20) -- (4.84,-2.74);
+    \draw[azulesc, line width=0.5pt] (4.84,-0.34) -- (5.08,-0.34) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {FEVE};
+    \draw[azulesc, line width=0.5pt] (4.84,-0.64) -- (5.08,-0.64) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Átrio esquerdo};
+    \draw[azulesc, line width=0.5pt] (4.84,-0.94) -- (5.08,-0.94) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Diâmetro diastólico do VE};
+    \draw[azulesc, line width=0.5pt] (4.84,-1.24) -- (5.08,-1.24) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Diâmetro sistólico do VE};
+    \draw[azulesc, line width=0.5pt] (4.84,-1.54) -- (5.08,-1.54) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Espessura do septo};
+    \draw[azulesc, line width=0.5pt] (4.84,-1.84) -- (5.08,-1.84) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Espessura da parede posterior};
+    \draw[azulesc, line width=0.5pt] (4.84,-2.14) -- (5.08,-2.14) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Diâmetro diastólico do VD};
+    \draw[azulesc, line width=0.5pt] (4.84,-2.44) -- (5.08,-2.44) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Contratilidade do VD};
+    \draw[azulesc, line width=0.5pt] (4.84,-2.74) -- (5.08,-2.74) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Índice cardiotorácico};
+    \folder{4.70}{-3.08}{Laboratório (1)}
+    \draw[azulesc, line width=0.5pt] (4.84,-3.28) -- (4.84,-3.42);
+    \draw[azulesc, line width=0.5pt] (4.84,-3.42) -- (5.08,-3.42) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Pro-BNP};
     \folder{9.50}{0.00}{Variáveis clínicas (6)}
-    \draw[azulesc, line width=0.5pt] (9.64,-0.20) -- (9.64,-1.90);
-    \draw[azulesc, line width=0.5pt] (9.64,-0.35) -- (9.88,-0.35) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Idade};
-    \draw[azulesc, line width=0.5pt] (9.64,-0.66) -- (9.88,-0.66) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Gênero};
-    \draw[azulesc, line width=0.5pt] (9.64,-0.97) -- (9.88,-0.97) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Classe NYHA};
-    \draw[azulesc, line width=0.5pt] (9.64,-1.28) -- (9.88,-1.28) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Ondas Q (necrose)};
-    \draw[azulesc, line width=0.5pt] (9.64,-1.59) -- (9.88,-1.59) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {TVNS};
-    \draw[azulesc, line width=0.5pt] (9.64,-1.90) -- (9.88,-1.90) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Taquiarritmia SV paroxística};
-    \folder{9.50}{-2.37}{ECG de repouso (7)}
-    \draw[azulesc, line width=0.5pt] (9.64,-2.57) -- (9.64,-4.58);
-    \draw[azulesc, line width=0.5pt] (9.64,-2.72) -- (9.88,-2.72) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Intervalo PR};
-    \draw[azulesc, line width=0.5pt] (9.64,-3.03) -- (9.88,-3.03) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Duração do QRS};
-    \draw[azulesc, line width=0.5pt] (9.64,-3.34) -- (9.88,-3.34) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {QRS $>$ 120 ms};
-    \draw[azulesc, line width=0.5pt] (9.64,-3.65) -- (9.88,-3.65) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Intervalo QT};
-    \draw[azulesc, line width=0.5pt] (9.64,-3.96) -- (9.88,-3.96) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {QT corrigido};
-    \draw[azulesc, line width=0.5pt] (9.64,-4.27) -- (9.88,-4.27) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Hipertrofia do VE};
-    \draw[azulesc, line width=0.5pt] (9.64,-4.58) -- (9.88,-4.58) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Distúrbio de condução};
+    \draw[azulesc, line width=0.5pt] (9.64,-0.20) -- (9.64,-1.84);
+    \draw[azulesc, line width=0.5pt] (9.64,-0.34) -- (9.88,-0.34) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Idade};
+    \draw[azulesc, line width=0.5pt] (9.64,-0.64) -- (9.88,-0.64) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Gênero};
+    \draw[azulesc, line width=0.5pt] (9.64,-0.94) -- (9.88,-0.94) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Classe NYHA};
+    \draw[azulesc, line width=0.5pt] (9.64,-1.24) -- (9.88,-1.24) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Ondas Q (necrose)};
+    \draw[azulesc, line width=0.5pt] (9.64,-1.54) -- (9.88,-1.54) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {TVNS};
+    \draw[azulesc, line width=0.5pt] (9.64,-1.84) -- (9.88,-1.84) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Taquiarritmia SV paroxística};
+    \folder{9.50}{-2.18}{ECG de repouso (7)}
+    \draw[azulesc, line width=0.5pt] (9.64,-2.38) -- (9.64,-4.32);
+    \draw[azulesc, line width=0.5pt] (9.64,-2.52) -- (9.88,-2.52) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Intervalo PR};
+    \draw[azulesc, line width=0.5pt] (9.64,-2.82) -- (9.88,-2.82) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Duração do QRS};
+    \draw[azulesc, line width=0.5pt] (9.64,-3.12) -- (9.88,-3.12) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {QRS $>$ 120 ms};
+    \draw[azulesc, line width=0.5pt] (9.64,-3.42) -- (9.88,-3.42) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Intervalo QT};
+    \draw[azulesc, line width=0.5pt] (9.64,-3.72) -- (9.88,-3.72) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {QT corrigido};
+    \draw[azulesc, line width=0.5pt] (9.64,-4.02) -- (9.88,-4.02) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Hipertrofia do VE};
+    \draw[azulesc, line width=0.5pt] (9.64,-4.32) -- (9.88,-4.32) node[right, font=\footnotesize, text=black, inner sep=1.5pt] {Distúrbio de condução};
   \end{tikzpicture}
 
   \vspace{0mm}
@@ -604,32 +610,6 @@
 \end{frame}
 
 % 19
-\begin{frame}{Variáveis clínicas e exames: o que é cada um}
-  \begin{columns}[T]
-    \column{0.40\textwidth}
-    \begin{block}{Seis variáveis clínicas}
-      \small
-      \begin{itemize}
-        \item Idade (anos)
-        \item Classe funcional NYHA
-        \item Gênero
-        \item Ondas Q de necrose
-        \item Taquicardia ventricular não sustentada
-        \item Taquiarritmia supraventricular paroxística
-      \end{itemize}
-    \end{block}
-    \column{0.58\textwidth}
-    \begin{block}{Exames, em três grupos}
-      \small
-      \begin{itemize}
-        \item \textbf{Ecocardiograma e radiografia}: FEVE, átrio esquerdo, diâmetros diastólico e sistólico e espessuras do ventrículo esquerdo, ventrículo direito (diâmetro e contratilidade), índice cardiotorácico.
-        \item \textbf{Laudo do ECG de repouso}: PR, QT, QT corrigido, QRS, QRS $>$ 120 ms, hipertrofia, distúrbio de condução.
-        \item \textbf{Laboratório}: Pro-BNP.
-      \end{itemize}
-    \end{block}
-  \end{columns}
-\end{frame}
-
 \subsection{Pré-processamento do sinal}
 
 % 20
