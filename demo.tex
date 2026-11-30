@@ -1393,32 +1393,15 @@
 
 % 37
 % 38
-\begin{frame}{Como esses resultados se comparam à literatura}
-  \begin{columns}[T]
-    \column{0.52\textwidth}
+\begin{frame}{O que aprendemos}
+  \begin{itemize}
     \small
-    \begin{itemize}
-      \item \textbf{Kim et al.}: 0,60 no subgrupo de insuficiência cardíaca,
-        coerente com as redes deste trabalho.
-      \item \textbf{Ramírez et al.}: 0,73 sem validação separada.
-      \item \textbf{Swee et al.}: replicação nas condições deles (746
-        pacientes, derivação Y, segmentos contíguos).
-    \end{itemize}
-    \column{0.46\textwidth}
-    \centering
-    \scriptsize
-    \begin{tabular}{lc}
-      \toprule
-      Modelo (só ECG) & AUC por partição \\
-      \midrule
-      44 marcadores, L1 & 0,605 $\pm$ 0,088 \\
-      4 pré-especificados & \textbf{0,659} $\pm$ 0,078 \\
-      Swee et al. & 0,682 $\pm$ 0,030 \\
-      \bottomrule
-    \end{tabular}
-  \end{columns}
-  \msg{Desempenho próximo ao de Swee et al., com modelos mais simples; a
-    diferença está dentro do intervalo de confiança.}
+    \item \textbf{Cenário I (redes sobre o sinal bruto):} 15 redes (CNNs, ResNets, CNN do Optuna) ficaram entre 0,48 e 0,56 de AUC geral; a melhor foi a ResNet-18 mínima, com 0,562.
+    \item \textbf{Cenário II (marcadores extraídos do ECG):} superaram as redes. Dois marcadores da literatura (desvio-padrão da frequência cardíaca e carga de ectopia), em regressão logística, chegaram a 0,647; os 44 marcadores de 5 minutos, com PCA (4) e logística, a 0,624.
+    \item \textbf{Cenário III (clínicas e exames):} as 6 variáveis clínicas deram 0,661; somadas a 2 marcadores do ECG, 0,689; os 4 grupos de exames (eco e radiografia, ECG de repouso, Pro-BNP e Holter tabulado), 0,738.
+  \end{itemize}
+  \msg{O processamento do ECG com extração de características produziu
+    preditores de MSC superiores ao aprendizado profundo sobre o sinal bruto.}
 \end{frame}
 
 % 39
