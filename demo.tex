@@ -212,6 +212,31 @@
 \section{Trabalhos relacionados}
 % ==============================================================================
 
+\begin{frame}{Padrões e critérios que seguimos}
+  \begin{columns}[T]
+    \column{0.50\textwidth}
+    \nocite{taskforce1996heart}
+    \begin{block}{Variabilidade da frequência cardíaca}
+      \footnotesize
+      \begin{itemize}
+        \item \textit{Heart rate variability: standards of measurement, physiological interpretation, and clinical use}: diretriz da \textit{Task Force} das sociedades europeia e norte-americana de cardiologia (1996).
+        \item Os marcadores usam só intervalos entre batimentos normais (NN).
+        \item Análise espectral (VLF, LF, HF, LF/HF): pelo menos 2 min para a faixa LF e \textbf{5 min} como padrão.
+        \item Por isso o espectro e a entropia entram só no \textbf{protocolo A (5 min)}, e não no B (30 s).
+      \end{itemize}
+    \end{block}
+    \column{0.48\textwidth}
+    \begin{block}{Vazamento de dados \cite{kapoor2023leakage}}
+      \footnotesize
+      \begin{itemize}
+        \item \textit{Leakage and the reproducibility crisis in machine-learning-based science} (Kapoor e Narayanan, 2023).
+        \item Janelas do mesmo paciente no treino e no teste fazem o modelo reconhecer o paciente, e não o desfecho.
+        \item Prevenção adotada: divisão \textbf{por paciente} e métricas calculadas após agregar as predições das janelas.
+      \end{itemize}
+    \end{block}
+  \end{columns}
+\end{frame}
+
 % 8
 \begin{frame}{Na coorte MUSIC: marcadores do ECG e variáveis clínicas}
   \begin{block}{\citeonline{ramirez2017sudden}}
