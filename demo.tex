@@ -1025,19 +1025,22 @@
 % 24
 \begin{frame}{Cenário III: as variáveis clínicas sozinhas e somadas ao ECG}
   \centering
-  \begin{tikzpicture}[node distance=0.5cm]
-    \node[caixa, text width=3cm] (c) {Variáveis clínicas\\e exames};
-    \node[caixa, text width=3cm, below left=0.7cm and 0.3cm of c] (m) {+ marcadores\\do ECG (Cenário II)};
-    \node[caixa, text width=3cm, below right=0.7cm and 0.3cm of c] (s) {+ sinal bruto\\(rede do Cenário I)};
-    \node[caixav, text width=3cm, below=0.6cm of m] (lm) {Regressão logística\\com as duas fontes};
-    \node[caixad, text width=3cm, below=0.6cm of s] (rc) {Rede com concatenação\\ResNet-18 + ramo clínico};
-    \draw[seta] (c) -- (m); \draw[seta] (c) -- (s);
-    \draw[seta] (m) -- (lm); \draw[seta] (s) -- (rc);
+  \begin{tikzpicture}[every node/.style={font=\scriptsize}]
+    \node[caixa, text width=9.4cm] (c) at (0,0) {\textbf{6 variáveis clínicas}\\ idade, gênero, classe NYHA, ondas Q, TVNS e taquiarritmia SV};
+    \node[caixa, text width=4.4cm] (s) at (-2.6,-1.75) {\textbf{+ sinal bruto} (Cenário I)\\ derivações X, Y e Z do Holter};
+    \node[caixa, text width=4.4cm] (m) at (2.6,-1.75) {\textbf{+ marcadores do ECG} (Cenário II)\\ 2, 4, 8 ou 44 marcadores};
+    \node[caixad, text width=4.4cm] (rc) at (-2.6,-3.35) {Rede com concatenação\\ ResNet-18 + ramo clínico};
+    \node[caixav, text width=4.4cm] (lm) at (2.6,-3.35) {Regressão logística\\ com as duas fontes};
+    \node[font=\scriptsize, text width=4.4cm, align=center, text=cinza] (rs) at (-2.6,-4.5) {AUC geral: 0,52 a 0,58};
+    \node[font=\scriptsize, text width=4.4cm, align=center, text=cinza] (ms) at (2.6,-4.5) {AUC geral: 0,67 a 0,69};
+    \draw[seta] (c.south) -- ++(0,-0.2) -| (s.north);
+    \draw[seta] (c.south) -- ++(0,-0.2) -| (m.north);
+    \draw[seta] (s) -- (rc); \draw[seta] (m) -- (lm);
   \end{tikzpicture}
-  \vspace{0.2cm}
+  \vspace{0.1cm}
   \begin{itemize}
     \small
-    \item Referência: logística L2 sobre as seis variáveis clínicas.
+    \item Referência: logística L2 sobre as seis variáveis clínicas (0,661).
     \item Rede com concatenação: treino conjunto, taxa reduzida no extrator
       ou extrator congelado.
   \end{itemize}
