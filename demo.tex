@@ -1207,9 +1207,9 @@
     2 marcadores & Logística L2 & 2 & 0,647 [0,559--0,727] & 0,659 $\pm$ 0,062 & 0,230 & 0,527 & 0,758 \\
     8 marcadores ($p<0{,}05$) & Logística L2 & 8 & 0,633 [0,550--0,717] & 0,639 $\pm$ 0,061 & 0,198 & 0,527 & 0,671 \\
     8 marcadores ($p<0{,}05$) & Logística L1 & 8 & 0,633 [0,550--0,715] & 0,641 $\pm$ 0,058 & 0,202 & 0,527 & 0,686 \\
-    8 marcadores ($p<0{,}05$) & Random Forest & 8 & 0,641 [0,561--0,720] & 0,646 $\pm$ 0,041 & 0,206 & 0,109 & 0,955 \\
+    8 marcadores ($p<0{,}05$) & Random Forest & 8 & 0,641 [0,561--0,720] & 0,646 $\pm$ 0,041 & 0,206 & 0,109 & \cellcolor{melhor}0,955 \\
     Clínicas + 4 marcadores & Logística L2 & 10 & 0,684 [0,601--0,762] & 0,696 $\pm$ 0,083 & 0,220 & 0,582 & 0,755 \\
-    Clínicas + 2 marcadores & Logística L2 & 8 & 0,689 [0,607--0,769] & 0,700 $\pm$ 0,087 & 0,251 & 0,636 & 0,714 \\
+    Clínicas + 2 marcadores & Logística L2 & 8 & \cellcolor{melhor}0,689 [0,607--0,769] & \cellcolor{melhor}0,700 $\pm$ 0,087 & \cellcolor{melhor}0,251 & \cellcolor{melhor}0,636 & 0,714 \\
     \bottomrule
   \end{tabular}
   \vspace{0.1cm}
@@ -1218,7 +1218,7 @@
     \item Poucos marcadores, sozinhos, chegam a \textbf{0,63 a 0,65}; somados às
       variáveis clínicas, a \textbf{0,68 a 0,69}.
   \end{itemize}
-  \fonte{Logística L2, $C = 1$. Sens. e espec. no limiar de cada modelo.}
+  \fonte{Logística L2, $C = 1$. Sens. e espec. no limiar de cada modelo. \colorbox{melhor}{Azul}: melhor valor da coluna.}
 \end{frame}
 
 % protocolo B: tabelas
@@ -1234,65 +1234,31 @@
     \multicolumn{8}{l}{\textit{Conjunto 1: valor típico (mediana ou média)}} \\
     1 & Logística L2 & 32 & 0,552 [0,461--0,641] & 0,556 $\pm$ 0,103 & 0,168 & 0,345 & 0,719 \\
     1 & Logística L1 & 32 & 0,550 [0,457--0,637] & 0,555 $\pm$ 0,094 & 0,172 & 0,364 & 0,740 \\
-    1 & PCA (4) + logística & 32 & 0,563 [0,477--0,646] & 0,568 $\pm$ 0,079 & 0,190 & 0,327 & 0,818 \\
+    1 & PCA (4) + logística & 32 & \cellcolor{melhor}0,563 [0,477--0,646] & 0,568 $\pm$ 0,079 & 0,190 & 0,327 & 0,818 \\
     1 & Random Forest & 32 & 0,532 [0,439--0,621] & 0,541 $\pm$ 0,093 & 0,196 & 0,291 & 0,808 \\
     \midrule
     \multicolumn{8}{l}{\textit{Conjunto 2: 1 + intervalo interquartil + fração de segmentos com evento}} \\
     2 & Logística L2 & 64 & 0,540 [0,447--0,626] & 0,542 $\pm$ 0,118 & 0,196 & 0,436 & 0,652 \\
     2 & Logística L1 & 64 & 0,548 [0,456--0,638] & 0,555 $\pm$ 0,081 & 0,185 & 0,364 & 0,715 \\
-    \textbf{2} & \textbf{PCA (4) + logística} & 64 & \textbf{0,619} [0,537--0,700] & 0,623 $\pm$ 0,045 & 0,226 & 0,527 & 0,636 \\
+    \textbf{2} & \textbf{PCA (4) + logística} & 64 & \cellcolor{melhor}\textbf{0,619} [0,537--0,700] & 0,623 $\pm$ 0,045 & 0,226 & 0,527 & 0,636 \\
     2 & Random Forest & 64 & 0,562 [0,469--0,652] & 0,569 $\pm$ 0,074 & 0,207 & 0,255 & 0,864 \\
     \midrule
     \multicolumn{8}{l}{\textit{Conjunto 3: todos os resumos (inclui percentis 10 e 90)}} \\
     3 & Logística L2 & 122 & 0,545 [0,452--0,633] & 0,543 $\pm$ 0,131 & 0,186 & 0,382 & 0,695 \\
     3 & Logística L1 & 122 & 0,550 [0,461--0,638] & 0,558 $\pm$ 0,085 & 0,195 & 0,400 & 0,684 \\
     3 & PCA (4) + logística & 122 & 0,548 [0,461--0,635] & 0,559 $\pm$ 0,123 & 0,193 & 0,436 & 0,688 \\
-    3 & Random Forest & 122 & 0,582 [0,495--0,671] & 0,593 $\pm$ 0,090 & 0,233 & 0,200 & 0,907 \\
+    3 & Random Forest & 122 & \cellcolor{melhor}0,582 [0,495--0,671] & 0,593 $\pm$ 0,090 & 0,233 & 0,200 & 0,907 \\
     \bottomrule
   \end{tabular}}
   \vspace{0.05cm}
   \scriptsize
   \begin{itemize}
-    \item \textbf{11 das 12} têm IC que inclui 0,5; a exceção é a melhor de doze. Clínicas: 0,661.
+    \item \textbf{11 das 12} têm IC que inclui 0,5; a exceção é a melhor de doze. Clínicas: 0,661. \colorbox{melhor}{Azul}: melhor AUC geral de cada conjunto.
   \end{itemize}
   \fonte{Sensibilidade e especificidade: média das cinco partições. AUPRC do acaso: 0,106. Treinados sobre cada segmento (0,53 a 0,56, todos com IC incluindo 0,5): logística L2 0,563; PCA (6) 0,532; floresta 0,564; \textit{gradient boosting} 0,549.}
 \end{frame}
 
 % 33
-\begin{frame}{Cenário II: dois marcadores da frequência bastam}
-  \begin{columns}[c]
-    \column{0.52\textwidth}
-    \small
-    \textbf{Escolhidos de antemão, pela literatura}
-    \begin{itemize}
-      \item desvio-padrão da frequência cardíaca entre os segmentos;
-      \item carga de ectopia;
-      \item sem olhar o desfecho desta coorte.
-    \end{itemize}
-    \textbf{Modelo e resultado}
-    \begin{itemize}
-      \item logística L2, um modelo por derivação;
-      \item AUC entre 0,635 e 0,660;
-      \item \textbf{0,647} [0,563--0,726] na derivação mais limpa em cada segmento.
-    \end{itemize}
-    \column{0.45\textwidth}
-    \centering
-    \begin{tikzpicture}
-      \begin{axis}[xbar, width=4.8cm, height=4.4cm, xmin=0.45, xmax=0.72, xtick={0.5,0.6,0.7},
-          symbolic y coords={I: rede,II: PCA,II: 2 marc.,III: clínicas},
-          ytick=data, y tick label style={font=\scriptsize},
-          x tick label style={font=\scriptsize, /pgf/number format/use comma},
-          nodes near coords, nodes near coords style={font=\scriptsize, /pgf/number format/use comma, /pgf/number format/precision=3},
-          bar width=8pt, xlabel={\scriptsize AUC geral}, enlarge y limits=0.2]
-        \addplot[fill=destaque!60, draw=destaque] coordinates {
-          (0.562,I: rede) (0.624,II: PCA) (0.647,II: 2 marc.) (0.661,III: clínicas)};
-        \draw[dashed, cinza] (axis cs:0.5,{[normalized]-1}) -- (axis cs:0.5,{[normalized]4});
-      \end{axis}
-    \end{tikzpicture}
-  \end{columns}
-  \msg{Dois marcadores ligados à frequência cardíaca: 0,085 acima da melhor rede.}
-\end{frame}
-
 \subsection{Cenário III: variáveis clínicas}
 
 % 34
