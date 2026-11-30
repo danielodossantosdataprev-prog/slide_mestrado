@@ -1204,14 +1204,14 @@
     \midrule
     Clínicas (referência) & Logística L2 & 6 & 0,661 [0,577--0,741] & 0,673 $\pm$ 0,114 & 0,233 & 0,564 & 0,699 \\
     \midrule
-    \multicolumn{8}{l}{\textit{Marcadores escolhidos olhando a coorte inteira}} \\
+    \multicolumn{8}{l}{\textit{Escolha feita com todos os pacientes (otimista)}} \\
     4 marcadores (1 a 4) & Logística L2 & 4 & 0,627 [0,541--0,710] & 0,631 $\pm$ 0,026 & 0,200 & 0,436 & 0,792 \\
     2 marcadores (1 e 2) & Logística L2 & 2 & 0,647 [0,559--0,727] & 0,659 $\pm$ 0,062 & 0,230 & 0,527 & 0,758 \\
     8 marcadores ($p<0{,}05$) & Logística L2 & 8 & 0,633 [0,550--0,717] & 0,639 $\pm$ 0,061 & 0,198 & 0,527 & 0,671 \\
     Clínicas + 4 marcadores (1 a 4) & Logística L2 & 10 & 0,684 [0,601--0,762] & 0,696 $\pm$ 0,083 & 0,220 & 0,582 & 0,755 \\
     Clínicas + 2 marcadores (1 e 2) & Logística L2 & 8 & 0,689 [0,607--0,769] & 0,700 $\pm$ 0,087 & 0,251 & 0,636 & 0,714 \\
     \midrule
-    \multicolumn{8}{l}{\textit{Seleção refeita dentro de cada partição}} \\
+    \multicolumn{8}{l}{\textit{Escolha feita só com os pacientes de treino (honesta)}} \\
     44 marcadores (4 escolhidos) & Logística L2 & 4 & 0,580 [0,497--0,660] & 0,589 $\pm$ 0,083 & 0,163 & 0,436 & 0,732 \\
     44 marcadores ($p<0{,}05$ na partição) & Logística L2 & 9 & 0,609 [0,528--0,690] & 0,614 $\pm$ 0,030 & 0,170 & 0,455 & 0,690 \\
     44 marcadores (8 de menor $p$) & Logística L2 & 8 & 0,622 [0,543--0,703] & 0,635 $\pm$ 0,048 & 0,166 & 0,564 & 0,636 \\
@@ -1221,9 +1221,9 @@
   \vspace{0.1cm}
   \begin{itemize}
     \footnotesize
-    \item Escolher olhando toda a coorte dá \textbf{cerca de 0,05 a mais} (0,627
-      contra 0,580; com as 8, 0,633 contra 0,622): é o otimismo da seleção. Os valores com seleção dentro da
-      partição são os que representam pacientes novos.
+    \item Escolher com todos os pacientes dá \textbf{cerca de 0,05 a mais} (0,627
+      contra 0,580; com as 8, 0,633 contra 0,622): é o otimismo da seleção. Os valores com escolha só no treino
+      são os que representam pacientes novos.
   \end{itemize}
   \fonte{Logística L2, $C = 1$. Sens. e espec. no limiar de cada modelo; 9 = média de variáveis por partição.}
 \end{frame}
