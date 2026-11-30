@@ -1165,7 +1165,7 @@
   \end{tikzpicture}
   \vspace{0.3cm}
   \begin{columns}[T]
-    \column{0.47\textwidth}
+    \column{0.40\textwidth}
     \begin{block}{Correção de comparações múltiplas}
       \footnotesize
       \begin{itemize}
@@ -1173,24 +1173,19 @@
         \item \textbf{2} resistem ao Bonferroni: DP da HF e DP da frequência cardíaca.
       \end{itemize}
     \end{block}
-    \column{0.51\textwidth}
-    \begin{block}{Por que 4 e 2, e não 8, 3 ou 2 da correção}
+    \column{0.58\textwidth}
+    \begin{block}{Quais são as 8, as 4 e os 2}
       \footnotesize
-      \begin{itemize}
-        \item Saíram 4 dos 8 por redundância ou por depender dos eletrodos: DP da HF e LF/HF, DP da entropia e amplitude da derivação Y.
-        \item Os 4 ficam compatíveis com a regra de dez eventos por variável.
-      \end{itemize}
+      \textbf{8} ($p<0{,}05$, do menor $p$ ao maior): DP da HF, DP da frequência cardíaca, média da HF, média da SD1/SD2, média da LF/HF, média da entropia amostral, média da amplitude Y, DP da entropia amostral.\\[2pt]
+      \textbf{4}: média da HF, DP da frequência cardíaca, média da entropia amostral, média da SD1/SD2.\\[2pt]
+      \textbf{2}: média da HF e DP da frequência cardíaca.
     \end{block}
   \end{columns}
   \fonte{A escolha usou o desfecho de toda a coorte: por isso é otimista (slide seguinte). No protocolo B (30 s), os 2 marcadores vêm da literatura, sem teste na coorte.}
 \end{frame}
 
 \begin{frame}{Cenário II (2/2): poucos marcadores e o otimismo da seleção}
-  \begin{block}{Quem são os marcadores escolhidos}
-    \footnotesize
-    \textbf{4 marcadores}: (1) média da potência HF, (2) desvio-padrão da frequência cardíaca, (3) média da entropia amostral e (4) média da razão SD1/SD2.\\
-    \textbf{2 marcadores}: somente (1) e (2).
-  \end{block}
+  \noindent\parbox{\textwidth}{\raggedright\footnotesize \textbf{4 marcadores}: (1) média da HF, (2) DP da freq. cardíaca, (3) média da entropia amostral, (4) média da SD1/SD2. \textbf{2}: (1) e (2).}
   \centering
   \scriptsize
   \setlength{\tabcolsep}{3pt}
@@ -1203,11 +1198,14 @@
     \multicolumn{8}{l}{\textit{Marcadores escolhidos olhando a coorte inteira}} \\
     4 marcadores (1 a 4) & Logística L2 & 4 & 0,627 [0,541--0,710] & 0,631 $\pm$ 0,026 & 0,200 & 0,436 & 0,792 \\
     2 marcadores (1 e 2) & Logística L2 & 2 & 0,647 [0,559--0,727] & 0,659 $\pm$ 0,062 & 0,230 & 0,527 & 0,758 \\
+    8 marcadores ($p<0{,}05$) & Logística L2 & 8 & 0,633 [0,550--0,717] & 0,639 & 0,198 & -- & -- \\
     Clínicas + 4 marcadores (1 a 4) & Logística L2 & 10 & 0,684 [0,601--0,762] & 0,696 $\pm$ 0,083 & 0,220 & 0,582 & 0,755 \\
     Clínicas + 2 marcadores (1 e 2) & Logística L2 & 8 & 0,689 [0,607--0,769] & 0,700 $\pm$ 0,087 & 0,251 & 0,636 & 0,714 \\
     \midrule
     \multicolumn{8}{l}{\textit{Seleção refeita dentro de cada partição}} \\
     44 marcadores (4 escolhidos) & Logística L2 & 4 & 0,580 [0,497--0,660] & 0,589 $\pm$ 0,083 & 0,163 & 0,436 & 0,732 \\
+    44 marcadores ($p<0{,}05$ na partição) & Logística L2 & 9 & 0,609 [0,528--0,690] & 0,614 & 0,170 & -- & -- \\
+    44 marcadores (8 de menor $p$) & Logística L2 & 8 & 0,622 [0,543--0,703] & 0,635 & 0,166 & -- & -- \\
     Clínicas + 44 marcadores (6 escolhidas) & Logística L2 & 6 & 0,640 [0,552--0,726] & 0,644 $\pm$ 0,068 & 0,185 & 0,527 & 0,734 \\
     \bottomrule
   \end{tabular}
@@ -1215,10 +1213,10 @@
   \begin{itemize}
     \footnotesize
     \item Escolher olhando toda a coorte dá \textbf{cerca de 0,05 a mais} (0,627
-      contra 0,580): é o otimismo da seleção. Os valores com seleção dentro da
+      contra 0,580; com as 8, 0,633 contra 0,622): é o otimismo da seleção. Os valores com seleção dentro da
       partição são os que representam pacientes novos.
   \end{itemize}
-  \fonte{Logística L2 com $C = 1$. Sensibilidade e especificidade no limiar de cada modelo.}
+  \fonte{Logística L2, $C = 1$. Sens. e espec. no limiar de cada modelo; -- = não calculado; 9 = média por partição.}
 \end{frame}
 
 % protocolo B: tabelas
