@@ -194,8 +194,10 @@
   \begin{enumerate}\footnotesize
     \item \textbf{falta de comparação direta}: cada estudo avaliou uma única
       abordagem, em coortes e protocolos diferentes;
-    \item \textbf{avaliação otimista}: métricas por trecho do sinal e seleção
-      de variáveis com o desfecho de toda a coorte \cite{kapoor2023leakage};
+    \item \textbf{avaliação otimista}: o resultado parece melhor do que é porque
+      informação do teste vaza para o treino (\textit{vazamento de dados}
+      \cite{kapoor2023leakage}), por exemplo: trechos do mesmo paciente no
+      treino e no teste, ou variáveis escolhidas com o desfecho de toda a coorte;
     \item \textbf{fibrilação atrial na coorte}, que pode inflar a
       discriminação.
   \end{enumerate}
