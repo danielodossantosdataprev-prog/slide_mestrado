@@ -1233,6 +1233,8 @@
     8 marcadores ($p<0{,}05$) & Logística L2 & 8 & 0,633 [0,550--0,717] & 0,639 $\pm$ 0,061 & 0,198 & 0,527 & 0,671 \\
     8 marcadores ($p<0{,}05$) & Logística L1 & 8 & 0,633 [0,550--0,715] & 0,641 $\pm$ 0,058 & 0,202 & 0,527 & 0,686 \\
     8 marcadores ($p<0{,}05$) & Random Forest & 8 & 0,641 [0,561--0,720] & 0,646 $\pm$ 0,041 & 0,206 & 0,109 & \cellcolor{melhor}0,955 \\
+    Clínicas + 44 marcadores & Logística L2 & 50 & 0,672 [0,597--0,745] & 0,679 $\pm$ 0,099 & 0,201 & 0,582 & 0,662 \\
+    Clínicas + 44 marcadores & Logística L1 & 50 & 0,681 [0,604--0,756] & 0,690 $\pm$ 0,065 & 0,191 & 0,527 & 0,771 \\
     Clínicas + 4 marcadores & Logística L2 & 10 & 0,684 [0,601--0,762] & 0,696 $\pm$ 0,083 & 0,220 & 0,582 & 0,755 \\
     Clínicas + 2 marcadores & Logística L2 & 8 & \cellcolor{melhor}0,689 [0,607--0,769] & \cellcolor{melhor}0,700 $\pm$ 0,087 & \cellcolor{melhor}0,251 & \cellcolor{melhor}0,636 & 0,714 \\
     \bottomrule
@@ -1241,7 +1243,7 @@
   \begin{itemize}
     \footnotesize
     \item Poucos marcadores, sozinhos, chegam a \textbf{0,63 a 0,65}; somados às
-      variáveis clínicas, a \textbf{0,68 a 0,69}.
+      variáveis clínicas, a \textbf{0,67 a 0,69}.
   \end{itemize}
   \fonte{Logística L2, $C = 1$. Sens. e espec. no limiar de cada modelo. \colorbox{melhor}{Azul}: melhor valor da coluna.}
 \end{frame}
@@ -1291,7 +1293,7 @@
   \centering
   \footnotesize
   \setlength{\tabcolsep}{6pt}
-  \renewcommand{\arraystretch}{1.05}
+  \renewcommand{\arraystretch}{0.95}
   \begin{tabular}{lcc}
     \toprule
     \textbf{Grupo} & \textbf{Sozinho} & \textbf{+ 6 clínicas} \\
@@ -1300,6 +1302,8 @@
     Ecocardiograma e radiografia & \textbf{0,714} [0,641--0,774] & \textbf{0,720} [0,640--0,789] \\
     Laudo do ECG de repouso & 0,627 [0,550--0,710] & 0,684 [0,611--0,762] \\
     Pro-BNP & 0,682 [0,605--0,753] & 0,708 [0,629--0,782] \\
+    \midrule
+    \shortstack[l]{Os 4 grupos de exames juntos (eco e radiografia,\\ ECG de repouso, Pro-BNP e Holter tabulado)} & 0,738 & 0,733 [0,656--0,804] \\
     \midrule
     Holter tabulado pelo estudo (10 medidas) & 0,633 [0,555--0,713] & 0,673 [0,596--0,752] \\
     \midrule
@@ -1310,7 +1314,7 @@
     Holter extraído do ECG, protocolo A (4) & 0,616 [0,530--0,704] & 0,677 [0,595--0,755] \\
     \bottomrule
   \end{tabular}
-  \vspace{0.2cm}
+  \vspace{0.05cm}
   \begin{itemize}
     \footnotesize
     \item Ecocardiograma e Pro-BNP foram os mais informativos
@@ -1371,17 +1375,17 @@
         & CNN (Optuna) & 0,556 \\
         & CNN mínima, 10 s & 0,554 \\
       \midrule
-      II & 2 marcadores pré-especificados & 0,647 \\
+      II & 2 marcadores da literatura (30 s) & 0,647 \\
          & PCA (4), protocolo A & 0,624 \\
          & PCA (4), protocolo B & 0,619 \\
       \midrule
-      III & Exames do estudo & 0,738 \\
-          & Clínicas + exames & 0,733 \\
-          & Clínicas + ecocardiograma & 0,720 \\
+      III & 4 grupos de exames juntos & 0,738 \\
+          & Clínicas + 4 grupos de exames & 0,733 \\
+          & Clínicas + eco e radiografia & 0,720 \\
       \bottomrule
     \end{tabular}
   \end{columns}
-  \fonte{As curvas mostram os melhores modelos cujas predições foram salvas; a tabela traz os melhores valores de cada cenário.}
+  \fonte{As curvas mostram os melhores modelos cujas predições foram salvas; a tabela traz os melhores valores de cada cenário. 4 grupos de exames: ecocardiograma e radiografia, ECG de repouso, Pro-BNP e Holter tabulado.}
 \end{frame}
 
 % ==============================================================================
@@ -1398,7 +1402,7 @@
       redes; a informação está em \textbf{poucos marcadores} ligados à
       frequência cardíaca (0,647).
     \item \textbf{Cenário III}: clínicas sozinhas, 0,661; somadas aos
-      marcadores, 0,681; com os exames, até 0,738.
+      marcadores, até 0,69; com os exames, até 0,738.
   \end{itemize}
   \msg{O processamento do ECG com extração de características produziu
     preditores de MSC superiores ao aprendizado profundo sobre o sinal bruto.}
