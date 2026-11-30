@@ -1161,7 +1161,7 @@
     \draw[->] (a) -- (b); \draw[->] (b) -- (c); \draw[->] (c) -- (d);
     \node[sd, below=0.15cm of b] {Mann-Whitney\\(44 testes: ${\sim}2$ por acaso)};
     \node[sd, below=0.15cm of c] {fisiologia e\\baixa redundância};
-    \node[sd, below=0.15cm of d] {HF (média) e\\DP da freq. cardíaca};
+    \node[sd, below=0.15cm of d] {HF (média) e\\desvio-padrão da\\freq. cardíaca};
   \end{tikzpicture}
   \vspace{0.3cm}
   \begin{columns}[T]
@@ -1169,23 +1169,32 @@
     \begin{block}{Correção de comparações múltiplas}
       \footnotesize
       \begin{itemize}
-        \item \textbf{3} resistem ao Benjamini-Hochberg: média e DP da HF, DP da frequência cardíaca;
-        \item \textbf{2} resistem ao Bonferroni: DP da HF e DP da frequência cardíaca.
+        \item \textbf{3} resistem ao Benjamini-Hochberg: média e desvio-padrão da HF, desvio-padrão da frequência cardíaca;
+        \item \textbf{2} resistem ao Bonferroni: desvio-padrão da HF e desvio-padrão da frequência cardíaca.
       \end{itemize}
     \end{block}
     \column{0.58\textwidth}
     \begin{block}{Quais são as 8, as 4 e os 2}
-      \footnotesize
-      \textbf{8} ($p<0{,}05$, do menor $p$ ao maior): DP da HF, DP da frequência cardíaca, média da HF, média da SD1/SD2, média da LF/HF, média da entropia amostral, média da amplitude Y, DP da entropia amostral.\\[2pt]
-      \textbf{4}: média da HF, DP da frequência cardíaca, média da entropia amostral, média da SD1/SD2.\\[2pt]
-      \textbf{2}: média da HF e DP da frequência cardíaca.
+      \centering\scriptsize\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{0.95}
+      \begin{tabular}{lccc}
+        Marcador (do menor $p$ ao maior) & 8 & 4 & 2 \\
+        \midrule
+        Potência HF, desvio-padrão & \checkmark & & \\
+        Frequência cardíaca, desvio-padrão & \checkmark & \checkmark & \checkmark \\
+        Potência HF, média & \checkmark & \checkmark & \checkmark \\
+        Razão SD1/SD2, média & \checkmark & \checkmark & \\
+        Razão LF/HF, média & \checkmark & & \\
+        Entropia amostral, média & \checkmark & \checkmark & \\
+        Amplitude da derivação Y, média & \checkmark & & \\
+        Entropia amostral, desvio-padrão & \checkmark & & \\
+      \end{tabular}
     \end{block}
   \end{columns}
   \fonte{A escolha usou o desfecho de toda a coorte: por isso é otimista (slide seguinte). No protocolo B (30 s), os 2 marcadores vêm da literatura, sem teste na coorte.}
 \end{frame}
 
 \begin{frame}{Cenário II (2/2): poucos marcadores e o otimismo da seleção}
-  \noindent\parbox{\textwidth}{\raggedright\footnotesize \textbf{4 marcadores}: (1) média da HF, (2) DP da freq. cardíaca, (3) média da entropia amostral, (4) média da SD1/SD2. \textbf{2}: (1) e (2).}
+  \noindent\parbox{\textwidth}{\raggedright\footnotesize \textbf{4 marcadores}: (1) média da HF, (2) desvio-padrão da freq. cardíaca, (3) média da entropia amostral, (4) média da SD1/SD2. \textbf{2}: (1) e (2).}
   \centering
   \scriptsize
   \setlength{\tabcolsep}{3pt}
