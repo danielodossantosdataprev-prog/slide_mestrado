@@ -1133,7 +1133,7 @@
     \column{0.48\textwidth}
     \small
     \begin{itemize}
-      \item Os 15 resultados das redes sobre o sinal bruto ficam em torno de \textbf{0,48 a 0,56} de AUC geral (acaso: 0,5).
+      \item Os 15 resultados das redes sobre o sinal bruto ficam em torno de \textbf{0,48 a 0,56} de AUC geral.
       \item As curvas mostram os 3 melhores.
       \item VPP entre 0,09 e 0,14, próximo da prevalência (0,106).
     \end{itemize}
@@ -1295,7 +1295,7 @@
   \renewcommand{\arraystretch}{0.95}
   \begin{tabular}{lcc}
     \toprule
-    \textbf{Grupo} & \textbf{Sozinho} & \textbf{+ 6 clínicas} \\
+    \textbf{Grupo} & \textbf{Sozinho (AUC geral)} & \textbf{+ 6 clínicas (AUC geral)} \\
     \midrule
     Seis variáveis clínicas & 0,661 [0,577--0,741] & --- \\
     Ecocardiograma e radiografia & \textbf{0,714} [0,641--0,774] & \textbf{0,720} [0,640--0,789] \\
@@ -1392,21 +1392,6 @@
 % ==============================================================================
 
 % 37
-\begin{frame}{O que aprendemos}
-  \begin{itemize}
-    \item \textbf{Cenário I}: redes profundas sobre o sinal bruto ficaram entre
-      0,48 e 0,56: desempenho modesto, com intervalos que incluem o acaso e
-      abaixo dos Cenários II e III.
-    \item \textbf{Cenário II}: os marcadores extraídos do ECG superaram as
-      redes; a informação está em \textbf{poucos marcadores} ligados à
-      frequência cardíaca (0,647).
-    \item \textbf{Cenário III}: clínicas sozinhas, 0,661; somadas aos
-      marcadores, até 0,69; com os exames, até 0,738.
-  \end{itemize}
-  \msg{O processamento do ECG com extração de características produziu
-    preditores de MSC superiores ao aprendizado profundo sobre o sinal bruto.}
-\end{frame}
-
 % 38
 \begin{frame}{Como esses resultados se comparam à literatura}
   \begin{columns}[T]
@@ -1453,8 +1438,9 @@
     \begin{block}{Trabalhos futuros}
       \footnotesize
       \begin{itemize}
-        \item Modelos sequenciais sobre os marcadores dos segmentos.
-        \item Representações pré-treinadas e orientadas por atributos clínicos.
+        \item \textbf{Cenário II, modelos mais complexos:} redes recorrentes (LSTM, GRU) e Transformer sobre a sequência de marcadores dos segmentos, em vez de resumir cada paciente em uma linha.
+        \item \textbf{Cenário I:} explorar outras redes, como representações pré-treinadas e orientadas por atributos clínicos.
+        \item \textbf{Outros pacientes:} testar com pacientes fora do ritmo sinusal, para verificar se os resultados mudam.
         \item Marcadores da repolarização (alternância da onda T).
         \item Análise de sobrevivência com riscos competitivos.
         \item Validação externa.
