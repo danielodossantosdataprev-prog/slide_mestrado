@@ -968,6 +968,31 @@
     20\,\% da mediana. O protocolo A priorizou a variabilidade; o B, a ectopia.}
 \end{frame}
 
+\begin{frame}{Quais variáveis entram em cada protocolo}
+  \begin{columns}[T]
+    \column{0.50\textwidth}
+    \begin{block}{Protocolo A (5 min): 44 variáveis}
+      \footnotesize
+      \textbf{22 marcadores}, cada um em 2 versões: a \textbf{média} (ou mediana) e o \textbf{desvio-padrão} entre os segmentos de 5 min do paciente.\\[3pt]
+      \textbf{Frequência e tempo (7):} frequência cardíaca média, intervalo RR médio, SDNN, RMSSD, pNN50, coeficiente de variação do RR, índice triangular.\\
+      \textbf{Frequência espectral (4):} VLF, LF, HF, LF/HF.\\
+      \textbf{Poincaré e complexidade (4):} SD1, SD2, SD1/SD2, entropia amostral.\\
+      \textbf{Morfologia (3):} QRS, QT, QTc.\\
+      \textbf{Amplitude (3):} derivações X, Y e Z.\\
+      \textbf{Irregularidade (1):} intervalos irregulares.
+    \end{block}
+    \column{0.48\textwidth}
+    \begin{block}{Protocolo B (30 s): resumo por paciente}
+      \footnotesize
+      Mesmos marcadores, em segmentos curtos, sem os que exigem segmentos longos (espectro e entropia). O \textbf{conjunto 1} (32 variáveis) usa o valor típico: a \textbf{mediana} de cada marcador e a \textbf{média} de cada contagem.\\[3pt]
+      \textbf{Variabilidade (8):} frequência cardíaca média, RR médio, SDNN, RMSSD, pNN50, SD1, SD2, SD1/SD2.\\
+      \textbf{Ectopia e pausas:} batimentos precoces, extrassístoles, dupletes, carga de ectopia, intervalos irregulares, maior pausa, pausas acima de 2 s.\\
+      \textbf{Morfologia:} QRS, QT, QTc, fração de ondas P e T, amplitude.
+    \end{block}
+  \end{columns}
+  \fonte{Cada marcador é definido nos dois slides anteriores. Conjuntos 2 e 3 do protocolo B acrescentam variação e percentis.}
+\end{frame}
+
 \subsection{Cenário III: variáveis clínicas}
 
 % 24
